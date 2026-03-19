@@ -85,7 +85,7 @@ developer = {
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-DataZahard-181717?style=for-the-badge&logo=github)](https://github.com/DataZahard)
-[![Email](https://img.shields.io/badge/Email-Reach%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Email](https://img.shields.io/badge/Email-Reach%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohnifsahu28dec11@gmail.com)
 
 </div>
 
