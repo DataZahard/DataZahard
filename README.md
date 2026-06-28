@@ -6,7 +6,7 @@
 
 <div align="center">
 
-### 👋 Hey, I'm **DataZahard**
+### 👋 Hey, I'm **Rohnit**
 #### 14 y/o Developer from India · Building real tools, not just learning
 
 [![Profile Views](https://komarev.com/ghpvc/?username=DataZahard&color=0e75b6&style=flat&label=Profile+Views)](https://github.com/DataZahard)
