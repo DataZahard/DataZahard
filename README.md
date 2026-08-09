@@ -19,7 +19,7 @@
 
 ```python
 developer = {
-    "name":       "DataZahard",
+    "name":       "Rohnit Sahu",
     "age":        14,
     "location":   "India 🇮🇳",
     "focus":      ["Web Dev", "Python Automation", "AI Tools", "Ethical Hacking"],
